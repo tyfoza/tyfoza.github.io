@@ -10,11 +10,15 @@ draft: false
 
 ### Přepis a strojový překlad titulků k filmu nebo seriálu
 
+{{< obr400 "Hardcastle_and_McCormick.webp" "" >}}   
+
 #### Motivace
 K mému oblíbenému seriálu z roku 1983 jsem nedohledal anglické titulky. Vytvoříme je automaticky ze zvukové stopy; a když už budeme mít anglické titulky, tak je strojově přeložíme do češtiny.
 
 #### Výsledek
 Tři série seriálu [Hardcaste and McCormick](https://www.csfd.cz/film/123702-hardcastle-a-mccormick/prehled/) mají v součtu 54 hodin videa. Celý postup přepisu a překladu běžel asi trojnásobek tohoto času. Vše lokálně bez závislosti na cloudu a to mám jen starou NVIDIA Quadro RTX 4000. Oba použité AI modely se bez problému vejdou do 8GB.
+
+**ke stažení: [titulky anglické a české](https://drive.google.com/file/d/1vj9Zp1_l9uLhAr0i3qrtdWmklwDIRGnC/view?usp=sharing)** k seriálu Hardcastle a McCormick
 
 #### Python skripty ke stažení
 [stáhnout](https://drive.google.com/drive/folders/1RE9ijzIvJKWEN6I34Lx8kmmEgDO2fyLg?usp=sharing) z Google Disku
