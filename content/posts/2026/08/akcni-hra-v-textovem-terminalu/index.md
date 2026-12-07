@@ -498,7 +498,7 @@ $$(8 + 2) + (8 + 2) = 20\text{ bajtů }$$
 
 $$(8 + 1) + (8 + 1) = 18\text{ bajtů }$$
 
-** Nepřátelské bomby (až 3 současně):** Během kobercového bombardování
+-   **Nepřátelské bomby (až 3 současně):** Během kobercového bombardování
 padají až 3 střely. Každá vyžaduje smazání staré stopy a vykreslení
 nového znaku "`v`".
 

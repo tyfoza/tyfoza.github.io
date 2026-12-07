@@ -34,7 +34,7 @@ něco nového pro MOS6502? Nebo jiný osmibit?
 Programování je jako modelaření. Psát pro osmibity je stavění lodí v
 láhvi. Je to cool, chce to specifické dovednosti a výsledky jsou zase
 spefické -- jsou za sklem. Nepoplavou, nepoletí; ať se držím přirovnání
-k modelaření. Jediná výhoda je, že loď v láhvi se nezapáší -- což je
+k modelaření. Jediná výhoda je, že loď v láhvi se nezapráší -- což je
 jediná výhoda kódění pro osmibity.
 
 Na 68k-MBC mám přímo z procesoru M68K výhled na kompatní blok téměř 1MB
