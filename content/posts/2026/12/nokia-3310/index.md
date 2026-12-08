@@ -16,7 +16,7 @@ Procesor telefonu má logickou jedničku na úrovni 2.8 voltů. Je nezbytné pou
 
 Se starou Nokií 3310, které umí pouze síť 2G (GSM) na frekvencích 900 a 1800 MHz si pořád zavoláme. Operátoři jsou povinni udržet 2G síť funkční do června 2028. Co bude dál, se uvidí. Pravděpodobně dojde během dalších let k postupnému útlumu. Na starou síť stále spoléhá obrovské množství průmyslových a bezpečnostních zařízení – třeba nouzové komunikátory ve výtazích, starší zabezpečovací systémy objektů, dálkové odečty energií, platební terminály nebo automatické tísňové volání v autech (eCall).
 
-{{< obr400 "adapter2.webp" "" >}} 
+{{< obr400 "adapter1.webp" "" >}} 
 {{< obr400 "pinout.webp" "pinout pro pogo piny" >}} 
 
 Na linuxu dobře posloužil `gammu`, který je forkem z roku 2002 původního projektu `gnokia`.
@@ -32,6 +32,7 @@ convert vstup.png \
     BMP3:startup.bmp
 ```
 {{< obr600 "nokia1.webp" "naposledy jsem tvořil nápis pixel po pixelu ve fontmakeru na Atari" >}}
+
 ```bash
 gammu setbitmap STARTUP startup.bmp
 ```
