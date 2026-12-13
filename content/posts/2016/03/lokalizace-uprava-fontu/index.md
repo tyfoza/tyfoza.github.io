@@ -25,7 +25,7 @@ Nebo třeba sázíte korektovanou maďarštinu a ve vašem fontu chybí ú s dv�
 <div style="text-align: justify;">
 <i>Profesionální cesta</i></div>
 <div style="text-align: justify;">
-Pokud se nechcete s lokalizací fontů piplat sami nebo potřebujeme profesioálně počeštěný font, který splňuje náročné standardy (třeba pro sazbu), doporučuju sáhnou po placené službě [<a href="https://fontycesky.cz/" target="_blank">fontycesky.cz</a>].
+Pokud se nechcete s lokalizací fontů piplat sami nebo potřebujete profesionálně počeštěný font, který splňuje náročné standardy (třeba pro sazbu), doporučuju sáhnout po placené službě [<a href="https://fontycesky.cz/" target="_blank">fontycesky.cz</a>].
 
 
 <div style="text-align: justify;">
