@@ -21,6 +21,13 @@ aliases:
 Řešili jste už někdy, že potřebujete použít nějaké nezvyklé písmo, které si stáhnete někde z internetu a ono neobsahuje české znaky? Pokud potřebujeme pár písmenek, tak to obvykle vyřešíme tak, že ručně dokreslíme háčky a čárky tam, kde je potřebujeme.</div>
 <div style="text-align: justify;">
 Nebo třeba sázíte korektovanou maďarštinu a ve vašem fontu chybí ú s dvěmi čárkami a třeba místo ó s dvěmi čárkami se vám zobrazuje í se stříškou. A přitom by stačilo chybějící písmenka doplnit a některá jen zaměnit...</div>
+<br>
+<div style="text-align: justify;">
+<i>Profesionální cesta</i></div>
+<div style="text-align: justify;">
+Pokud se nechcete s lokalizací fontů piplat sami nebo potřebujeme profesioálně počeštěný font, který splňuje náročné standardy (třeba pro sazbu), doporučuju sáhnou po placené službě [<a href="https://fontycesky.cz/" target="_blank">fontycesky.cz</a>].
+
+
 <div style="text-align: justify;">
 <br /></div>
 <div style="text-align: justify;">

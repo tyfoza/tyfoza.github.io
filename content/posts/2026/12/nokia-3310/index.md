@@ -9,14 +9,15 @@ draft: false
 
 {{< youtube AebqB6SvT4w >}}
 
-[model](https://www.printables.com/model/995212-mbusfbus-programming-adapter-for-nokia-3310-and-re) adaptéru k tisku
-
 Věc, kterou jsem dělal naposledy před čtvrt stoletím. Úkol zněl jasně: Nahrát do telefonu Nokia 3310 alternativní startovací obrázek a jiné logo operátora. 
 Procesor telefonu má logickou jedničku na úrovni 2.8 voltů. Je nezbytné použít TTL USB převodník 3.3V (CP2102). 
 
 Se starou Nokií 3310, které umí pouze síť 2G (GSM) na frekvencích 900 a 1800 MHz si pořád zavoláme. Operátoři jsou povinni udržet 2G síť funkční do června 2028. Co bude dál, se uvidí. Pravděpodobně dojde během dalších let k postupnému útlumu. Na starou síť stále spoléhá obrovské množství průmyslových a bezpečnostních zařízení – třeba nouzové komunikátory ve výtazích, starší zabezpečovací systémy objektů, dálkové odečty energií, platební terminály nebo automatické tísňové volání v autech (eCall).
 
 {{< obr400 "adapter1.webp" "" >}} 
+
+[model](https://www.printables.com/model/995212-mbusfbus-programming-adapter-for-nokia-3310-and-re) adaptéru k tisku
+
 {{< obr400 "pinout.webp" "pinout pro pogo piny" >}} 
 
 Na linuxu dobře posloužil `gammu`, který je forkem z roku 2002 původního projektu `gnokia`.
