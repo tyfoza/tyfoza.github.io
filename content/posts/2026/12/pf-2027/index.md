@@ -1,6 +1,6 @@
 ---
 title: "PF 2027"
-date: 2026-12-31T23:59:28+01:00
+date: 2026-12-31T20:59:28+01:00
 cover:
     image: "pf.webp"
 tags: ["Tak jde čas"]
