@@ -4,7 +4,7 @@ date: 2026-12-31T21:51:28+01:00
 cover:
     image: "pf.webp"
 tags: ["Tak jde čas"]
-draft: true
+draft: false
 ---
 
 {{< obr600 "pf.webp" "" >}}      
